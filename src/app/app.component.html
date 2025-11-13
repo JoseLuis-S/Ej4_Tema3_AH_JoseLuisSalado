@@ -1,3 +1,15 @@
 <ion-app>
-  <ion-router-outlet></ion-router-outlet>
-</ion-app>
+  <ion-header>
+  <ion-toolbar>
+  <ion-title>Ionic Sensores</ion-title>
+  </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">
+  <div *ngIf="showEureka" class="eureka">Eureka</div>
+  
+  
+  <app-gps></app-gps>
+  <app-sensores (lightChange)="onLightChange($event)"></app-sensores>
+  <app-camara></app-camara>
+  </ion-content>
+  </ion-app>

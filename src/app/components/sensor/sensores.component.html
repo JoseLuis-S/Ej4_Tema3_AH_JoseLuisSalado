@@ -1,0 +1,8 @@
+<div class="card">
+    <h3>Sensores</h3>
+    <p>Acelerómetro: x: {{accel.x | number:'1.2-2'}}, y: {{accel.y | number:'1.2-2'}}, z: {{accel.z | number:'1.2-2'}}</p>
+    <p *ngIf="lux !== null">Luminosidad (lux): {{ lux }}</p>
+    <p *ngIf="lux === null">Luminosidad: no disponible en este dispositivo / navegador</p>
+    <p *ngIf="humedad !== null">Humedad: {{ humedad }} %</p>
+    <p *ngIf="humedad === null">Humedad: sensor no disponible en la mayoría de móviles</p>
+    </div>

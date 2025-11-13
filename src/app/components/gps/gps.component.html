@@ -1,0 +1,6 @@
+<div class="card">
+    <h3>GPS</h3>
+    <p *ngIf="latitude !== null">Latitud: {{ latitude | number:'1.6-6' }}</p>
+    <p *ngIf="longitude !== null">Longitud: {{ longitude | number:'1.6-6' }}</p>
+    <p *ngIf="latitude === null">Buscando posición…</p>
+    </div>
